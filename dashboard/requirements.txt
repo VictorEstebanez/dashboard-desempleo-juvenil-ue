@@ -1,0 +1,24 @@
+# =============================================================================
+# Dashboard de desempleo juvenil UE — dependencias
+# TFM Máster en IA (UNIR) · Python 3.12
+#
+# Instalación:   pip install -r requirements.txt
+# (Se recomienda un entorno virtual: python -m venv .venv && source .venv/bin/activate)
+# =============================================================================
+
+# --- Núcleo de datos ---------------------------------------------------------
+pandas==3.0.2
+numpy==2.4.4
+pyarrow==24.0.0          # lectura/escritura de parquet
+
+# --- Aplicación (runtime) ----------------------------------------------------
+streamlit==1.58.0
+streamlit-folium==0.27.2 # mapa interactivo Folium con captura de clic
+folium==0.20.0
+branca==0.8.2            # escala de color del coroplético
+plotly==6.8.0            # gráficos de los paneles y mini-mapa
+
+# --- Preparación de datos (solo para scripts/prepare_dashboard_data.py) -------
+# No se necesitan para ejecutar la app, solo para regenerar data/processed/.
+shapely==2.1.2           # filtrado/simplificación de geometrías
+pyproj==3.7.2            # reproyección EPSG:3035 -> EPSG:4326

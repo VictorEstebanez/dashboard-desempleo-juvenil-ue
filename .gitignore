@@ -1,0 +1,56 @@
+# =============================================================================
+# .gitignore — TFM Desempleo Juvenil UE
+# =============================================================================
+
+# --- Entornos virtuales ------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# --- Caché y compilados de Python --------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Empaquetado / distribución ----------------------------------------------
+build/
+dist/
+*.egg-info/
+*.zip
+
+# --- Sistema operativo / editores --------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# --- Respaldo de la estructura antigua (no forma parte del repo) -------------
+_backup_original/
+
+# =============================================================================
+# Datos: se IGNORAN los ficheros brutos muy pesados de Eurostat, pero SÍ se
+# versionan los datasets limpios/modelables (.csv y .parquet) de data/processed
+# para que el proyecto sea replicable sin redescargar nada.
+# =============================================================================
+
+# Datos brutos de Eurostat (descargables; pesan ~59 MB). Coméntalo si quieres
+# subirlos al repo para una réplica 100 % offline.
+data/raw/*.csv
+
+# GeoJSON brutos de GISCO (descargables, varios MB)
+data/raw/*.geojson
+
+# Permitir explícitamente los datos procesados/limpios (anula reglas anteriores)
+!data/processed/**/*.csv
+!data/processed/**/*.parquet
+
+# Permitir los datos ya preparados del dashboard
+!dashboard/data/**/*.parquet
+!dashboard/data/**/*.geojson

@@ -1,0 +1,15 @@
+feature,importance_mean,importance_std
+geo,5.9591,0.0582
+age,3.8395,0.0516
+country_code,2.2682,0.0469
+is_aggregate_age,1.8207,0.0442
+sex,0.8291,0.0314
+flag_u,0.3805,0.0202
+geo_level,0.1857,0.0218
+is_aggregate_sex,0.1624,0.0147
+flag_d,0.0729,0.0093
+flag_b,0.0052,0.0018
+year_idx,0.0,0.0
+post_covid,0.0,0.0
+covid_period,0.0,0.0
+covid_peak,0.0,0.0

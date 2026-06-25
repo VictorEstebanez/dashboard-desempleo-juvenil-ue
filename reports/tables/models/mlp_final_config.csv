@@ -1,0 +1,2 @@
+hidden_layer_sizes,alpha,use_log1p,n_iter_final,best_val_score,n_layers,n_outputs
+"(128, 64, 32)",0.0001,True,91,0.9486,5,1

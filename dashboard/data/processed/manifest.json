@@ -1,0 +1,134 @@
+{
+  "generado": "2026-06-14T21:34:41+00:00",
+  "versiones": {
+    "python": "3.12.3",
+    "pandas": "3.0.2",
+    "pyarrow": "24.0.0",
+    "shapely": "2.1.2",
+    "pyproj": "3.7.2"
+  },
+  "crs": {
+    "origen": "EPSG:3035",
+    "destino": "EPSG:4326"
+  },
+  "dataset": {
+    "filas": 48938,
+    "columnas": [
+      "geo",
+      "country_code",
+      "geo_level",
+      "sex",
+      "age",
+      "year",
+      "is_aggregate_age",
+      "is_aggregate_sex",
+      "flag_b",
+      "flag_d",
+      "flag_u",
+      "unemp_rate",
+      "year_idx",
+      "covid_period",
+      "covid_peak",
+      "post_covid",
+      "split",
+      "pred_naive",
+      "pred_ridge",
+      "pred_rf",
+      "pred_mlp",
+      "geo_name",
+      "country_name"
+    ],
+    "anios": [
+      2016,
+      2025
+    ],
+    "entidades_geo": 371,
+    "por_nivel": {
+      "country": 33,
+      "nuts1": 101,
+      "nuts2": 237
+    },
+    "paises": 33,
+    "cohortes_sexo": [
+      "F",
+      "M",
+      "T"
+    ],
+    "cohortes_edad": [
+      "Y15-19",
+      "Y15-24",
+      "Y15-29",
+      "Y20-24",
+      "Y20-29",
+      "Y25-29"
+    ],
+    "split_por_anio": {
+      "test": {
+        "2016": 0,
+        "2017": 0,
+        "2018": 0,
+        "2019": 0,
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 4870,
+        "2025": 4727
+      },
+      "train": {
+        "2016": 4998,
+        "2017": 4989,
+        "2018": 4932,
+        "2019": 4916,
+        "2020": 4853,
+        "2021": 4933,
+        "2022": 4851,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0
+      },
+      "val": {
+        "2016": 0,
+        "2017": 0,
+        "2018": 0,
+        "2019": 0,
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 4869,
+        "2024": 0,
+        "2025": 0
+      }
+    }
+  },
+  "conciliacion_nuts2": {
+    "nuts2_en_datos": 237,
+    "nuts2_en_geojson": 299,
+    "coinciden": 237,
+    "en_datos_sin_geometria": [],
+    "en_geojson_sin_datos": 62,
+    "simplify_tolerance": 0.01
+  },
+  "validacion_eu27": {
+    "coincide_con_flag_EU_STAT": true,
+    "en_config_no_en_flag": [],
+    "en_flag_no_en_config": [],
+    "n_eu27": 27
+  },
+  "eu_reference_filas": 180,
+  "country_stats_filas": 4919,
+  "paises_no_ue_presentes": [
+    "CH",
+    "IS",
+    "MK",
+    "NO",
+    "RS",
+    "TR"
+  ],
+  "artefactos": {
+    "dashboard.parquet": "1.5 MB",
+    "nuts2.geojson": "273.9 KB",
+    "eu_reference.parquet": "5.0 KB",
+    "country_stats.parquet": "66.1 KB"
+  }
+}

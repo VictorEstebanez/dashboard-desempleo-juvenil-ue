@@ -1,0 +1,8 @@
+metric,value
+rows_total,79884.0
+rows_missing,23569.0
+pct_missing,29.5
+rows_low_reliability_u,38309.0
+pct_low_reliability_u,47.96
+rows_break_b,11466.0
+pct_break_b,14.35

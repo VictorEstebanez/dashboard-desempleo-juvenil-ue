@@ -1,0 +1,11 @@
+metric,value
+q1,9.4
+q3,23.3
+iqr,13.9
+lower_fence,-11.45
+upper_fence,44.15
+n_outliers_high,1947.0
+pct_outliers_high,3.98
+max_observed,90.7
+p99,57.3
+p995,62.9

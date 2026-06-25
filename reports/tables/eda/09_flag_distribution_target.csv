@@ -1,0 +1,4 @@
+flag,n_with,mean_with,median_with,std_with,n_without,mean_without,median_without,std_without
+flag_u,10644,16.18,11.4,13.27,38294,18.55,15.9,11.24
+flag_b,6653,18.16,14.7,12.09,42285,18.02,15.2,11.7
+flag_d,4987,21.48,18.5,10.74,43951,17.65,14.6,11.8

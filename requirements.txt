@@ -1,0 +1,25 @@
+# =============================================================================
+# Pipeline de datos y modelos — dependencias (ETL · EDA · Modelado)
+# TFM Máster Universitario en Inteligencia Artificial (UNIR) · Python 3.12
+#
+# Instalación:
+#   python -m venv .venv
+#   source .venv/bin/activate         # Windows: .\.venv\Scripts\activate
+#   pip install -r requirements.txt
+#
+# El dashboard de Streamlit tiene sus PROPIAS dependencias en
+# dashboard/requirements.txt (instálalas en un entorno aparte).
+# =============================================================================
+
+# --- Núcleo de datos ---------------------------------------------------------
+pandas==3.0.2
+numpy==2.4.4
+pyarrow==24.0.0          # lectura/escritura de Parquet
+scipy==1.15.2            # transformaciones del target y utilidades estadísticas
+
+# --- Machine Learning --------------------------------------------------------
+scikit-learn==1.6.1      # Ridge, RandomForest, MLP, preprocesado, métricas
+joblib==1.4.2            # serialización del preprocessor y los modelos
+
+# --- Visualización -----------------------------------------------------------
+matplotlib==3.10.1       # figuras de EDA, modelos y robustez

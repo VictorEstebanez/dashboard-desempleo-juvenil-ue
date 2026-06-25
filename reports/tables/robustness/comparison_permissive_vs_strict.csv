@@ -1,0 +1,9 @@
+model,variant,n,MAE,RMSE,R2,bias
+naive,permissive,9597,4.689,6.81,0.4365,3.094
+ridge,permissive,9597,4.229,6.146,0.5412,-1.869
+rf,permissive,9597,3.298,4.801,0.72,0.802
+mlp,permissive,9597,4.286,6.244,0.5264,0.118
+naive,strict,2431,5.265,7.433,0.5368,3.564
+ridge,strict,2431,4.909,7.179,0.5679,-1.76
+rf,strict,2431,3.831,5.47,0.7491,0.992
+mlp,strict,2431,4.409,6.086,0.6895,-0.444

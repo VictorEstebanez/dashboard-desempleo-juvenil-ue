@@ -1,0 +1,2 @@
+n_trees,depth_mean,depth_median,depth_max,leaves_mean,leaves_max,leaves_total,oob_R2
+500,41.77,42,52,21417.3,21679,10708642,0.9206
