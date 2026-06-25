@@ -22,7 +22,7 @@ género, la comparación de los cuatro modelos y el contexto territorial por pa�
 ## Instalación
 
 ```bash
-python -m venv .venv
+python -m venv .venv             # Windows: py -m venv .venv
 source .venv/bin/activate        # Windows: .\.venv\Scripts\activate
 pip install -r requirements.txt
 ```
