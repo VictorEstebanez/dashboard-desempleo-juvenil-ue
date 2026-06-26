@@ -112,7 +112,7 @@ Requiere **Python 3.12**. Se recomienda un entorno virtual.
 git clone <URL-del-repositorio>
 cd TFM
 
-python -m venv .venv
+python -m venv .venv                # Windows: py -m venv .venv
 source .venv/bin/activate          # Windows: .\.venv\Scripts\activate
 
 pip install -r requirements.txt
