@@ -177,6 +177,8 @@ python scripts/prepare_dashboard_data.py
 
 # levantar la aplicación
 streamlit run app.py
+# o con el entorno activado
+py -3 -m streamlit run app.py
 ```
 
 La app abre en `http://localhost:8501`. Un mapa coroplético de regiones NUTS-2
